@@ -1,6 +1,7 @@
 import defaultTrack from '@/assets/images/default-track-cover.jpg';
 import type { TrackAttributes } from '@/features/tracks/api/tracksApi.types.ts';
 import s from '@/features/tracks/ui/TracksPage/TracksList/TrackItem/TrackItem.module.css';
+import { ImHeart, ImHeartBroken } from 'react-icons/im';
 import { standardLocalDate } from '@/common/utils/standardLocalDate.ts';
 import { useRef, useState } from 'react';
 
@@ -96,6 +97,10 @@ export const TrackItem = ({ attributes, orderTrack }: Props) => {
       </div>
 
       <div>{formattedDate}</div>
+      <div className={s.grade}>
+        <ImHeart />
+        <ImHeartBroken />
+      </div>
     </div>
   );
 };

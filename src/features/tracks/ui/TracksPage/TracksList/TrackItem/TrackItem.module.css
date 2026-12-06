@@ -1,0 +1,68 @@
+
+.track {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 0;
+}
+
+.track_cover_name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.trackNameWrap {
+    display: block;
+    min-width: 0;
+    width: 170px;
+    white-space: nowrap;
+    overflow: hidden;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.img {
+    width: 50px;
+    height: 50px;
+}
+
+.grade {
+    display: flex;
+    gap: 10px;
+}
+
+.trackEllipses {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.titleTrack {
+    display: flex;
+    align-content: flex-start;
+    color: var(--text-primary);
+    font-weight: 400;
+}
+
+.nameTrack {
+    display: flex;
+    align-content: flex-start;
+    font-weight: 400;
+}
+
+.progressbar {
+    width: 170px;
+    height: 4px;
+    background-color: gray;
+    border-radius: 999px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.filledProgressbar {
+    height: 100%;
+    background-color: var(--accent-color);
+    transition: width 0.12s linear;
+}

@@ -61,8 +61,8 @@ export const TrackItem = ({ attributes, orderTrack }: Props) => {
           <img className={s.img} src={originalCover} alt={title} onClick={() => togglePlay()} />
         </div>
         <div className={s.trackNameWrap}>
-          <p className={`${s.titleTrack} ${s.trackEllipses}`}>Title: {title}</p>
-          <p className={`${s.nameTrack} ${s.trackEllipses}`}>Name: {user.name}</p>
+          <p className={`${s.titleTrack} ${s.trackEllipses}`}>{title}</p>
+          <p className={`${s.nameTrack} ${s.trackEllipses}`}>{user.name}</p>
         </div>
       </div>
       {attachments.length ? (

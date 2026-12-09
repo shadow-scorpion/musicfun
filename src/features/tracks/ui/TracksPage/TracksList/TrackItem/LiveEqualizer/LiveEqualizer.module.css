@@ -1,9 +1,9 @@
 .equalizer {
-    display: inline-flex;
+    display: flex;
+    justify-content: space-between;
     align-items: flex-end;
-    gap: 1px;
     height: 16px;
-    margin: 0;
+    width: 10px;
 }
 
 .equalizer-bar {
@@ -16,8 +16,6 @@
     animation-play-state: paused;
     transition: transform 0.2s ease, opacity 0.2s ease;
     opacity: 0.5;
-    margin: 0;
-    padding: 0;
 }
 
 .equalizer.is-playing .equalizer-bar {

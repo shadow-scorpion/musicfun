@@ -4,6 +4,7 @@ import s from '@/features/tracks/ui/TracksPage/TracksList/TrackItem/TrackItem.mo
 import { ImHeart, ImHeartBroken } from 'react-icons/im';
 import { standardLocalDate } from '@/common/utils/standardLocalDate.ts';
 import { useRef, useState } from 'react';
+import { LiveEqualizer } from '@/features/tracks/ui/TracksPage/TracksList/TrackItem/LiveEqualizer/LiveEqualizer.tsx';
 
 type Props = {
   attributes: TrackAttributes;
@@ -56,12 +57,14 @@ export const TrackItem = ({ attributes, orderTrack }: Props) => {
   return (
     <div className={s.track}>
       <div className={s.track_cover_name}>
-        <div>{orderTrack}</div>
+        <div className={s.orderTrack}>
+          {isPlaying ? <LiveEqualizer isPlaying={isPlaying} /> : <div>{orderTrack}</div>}
+        </div>
         <div>
           <img className={s.img} src={originalCover} alt={title} onClick={() => togglePlay()} />
         </div>
         <div className={s.trackNameWrap}>
-          <p className={`${s.titleTrack} ${s.trackEllipses}`}>{title}</p>
+          <p className={`${s.titleTrack} ${s.trackEllipses} ${isPlaying ? s.playingTrack : ''}`}>{title}</p>
           <p className={`${s.nameTrack} ${s.trackEllipses}`}>{user.name}</p>
         </div>
       </div>
@@ -71,7 +74,6 @@ export const TrackItem = ({ attributes, orderTrack }: Props) => {
           ref={audioRef}
           onPlay={() => setIsPlaying(true)}
           onPause={() => setIsPlaying(false)}
-          onEnded={() => setIsPlaying(false)}
           onTimeUpdate={handleTimeUpdate}
           onLoadedMetadata={handleLoadedMetadata}
         />

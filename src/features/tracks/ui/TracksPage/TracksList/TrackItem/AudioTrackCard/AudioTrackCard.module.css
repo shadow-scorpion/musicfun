@@ -1,0 +1,78 @@
+.audioTrack {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /*gap: 300px;*/
+    width: 60%;
+}
+
+.trackCoverName {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.orderTrack {
+    display: flex;
+    justify-content: center;
+    width: 22px;
+    /*text-align: center;*/
+}
+
+.trackNameWrap {
+    display: block;
+    width: 170px;
+    white-space: nowrap;
+    overflow: hidden;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.trackEllipsis {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.titleTrack {
+    display: block;
+    text-align: left;
+    color: var(--text-primary);
+    font-weight: 400;
+}
+
+.img {
+    width: 50px;
+    height: 50px;
+}
+
+.nameTrack {
+    display: flex;
+    align-content: flex-start;
+    font-weight: 400;
+}
+
+.progressbar {
+    width: 170px;
+    height: 4px;
+    background-color: gray;
+    border-radius: 999px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.filledProgressbar {
+    height: 100%;
+    background-color: var(--accent-color);
+    transition: width 0.12s linear;
+}
+
+.playingTrack {
+    color: var(--accent-color);
+}
+
+.coverButton {
+    border: none;
+}
